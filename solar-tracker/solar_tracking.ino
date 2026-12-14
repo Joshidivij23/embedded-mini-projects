@@ -18,9 +18,9 @@ int ldrbotr = 0; // bottom right LDR orange
  void setup () 
  {
   servohori.attach(10);
-  servohori.write(0);
+  servohori.write(servohLimitLow); // start inside the soft limits
   servoverti.attach(9);
-  servoverti.write(0);
+  servoverti.write(servovLimitLow); // start inside the soft limits
   delay(500);
  }
 
